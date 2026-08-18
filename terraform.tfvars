@@ -17,4 +17,14 @@ rg = {
       function  = "sig"
     }
   }
+
+   rg3 = {
+    name       = "RG_FB03"
+    location   = "westus"
+    managed_by = "terraform"
+    tags = {
+      node_type = "SC"
+      function  = "sig"
+    }
+  }
 }
